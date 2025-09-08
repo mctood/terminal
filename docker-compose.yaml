@@ -1,0 +1,11 @@
+services:
+  console:
+    build: ./console
+    restart: always
+    ports:
+      - "3000:3000"
+    volumes:
+      - console_data:/console
+
+volumes:
+  console_data:
